@@ -83,4 +83,9 @@ pnpm build       # next build (demo site)
 
 Bump `version` in `package.json`, add a `CHANGELOG.md` entry, then push a `vX.Y.Z`
 tag. `.github/workflows/publish.yml` publishes to npm with provenance and fails if
-the tag and the version disagree.
+the tag and the version disagree. It authenticates through npm trusted publishing
+(OIDC), so there is no `NPM_TOKEN` to renew. **Before the next release, register
+the trusted publisher on npmjs.com** (package Settings → Trusted Publisher → GitHub
+Actions): `piro0919/amivoice-realtime`, workflow `publish.yml`, "Allow npm publish"
+checked. npm drops a connection that sees no publish within 48 hours, so register it
+right before pushing the tag; the first successful publish makes it permanent.
