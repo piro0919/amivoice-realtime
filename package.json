@@ -74,10 +74,10 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@piro0919/biome-config": "github:piro0919/biome-config#v1.1.0",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.1",
     "@types/react-dom": "^19.3.0",
     "@types/ws": "^8.18.2",
     "@vercel/analytics": "^2.0.1",
