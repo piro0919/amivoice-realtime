@@ -213,7 +213,7 @@ importers:
         specifier: ^1.0.0
         version: 1.0.0
       lefthook:
-        specifier: ^2.2.3
+        specifier: ^2.2.4
         version: 2.2.4
       next:
         specifier: 16.4.6
@@ -240,7 +240,7 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0))
       ws:
-        specifier: ^8.23.0
+        specifier: ^8.23.1
         version: 8.23.1
 
 packages:
